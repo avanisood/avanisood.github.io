@@ -84,6 +84,7 @@ body {
 }
 
 .window-header h2 { margin: 0; font: inherit; }
+.hero .window-header { text-transform: none; }
 .window-controls { flex: none; letter-spacing: .25em; }
 .window-controls::after { content: '○○'; }
 .window-body { padding: clamp(1rem, 3vw, 1.75rem); }
@@ -129,11 +130,7 @@ body {
 .project-list article + article { border-top: 1px solid #c8dadd; }
 .project-type { margin: 0 0 .3rem; color: #1a4d5c; font: 700 .78rem/1.5 var(--ui-font); }
 .text-link { color: #1a4d5c; text-underline-offset: .15em; }
-.activities-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 1.25rem 2rem;
-}
+.teaching-notes p { margin: 0; max-width: 66ch; }
 
 .window-button {
   display: inline-block;
@@ -150,8 +147,6 @@ body {
 }
 
 .window-button:hover { background: #eee; }
-.window-button-gold { background: var(--gold); }
-.window-button-gold:hover { background: #d4a574; }
 
 :focus-visible { outline: 3px solid var(--teal); outline-offset: 3px; }
 
@@ -167,6 +162,6 @@ body {
 
 @media (max-width: 42rem) {
   .desktop { padding-top: 1.5rem; gap: 1rem; }
-  .hero-content, .activities-list { grid-template-columns: 1fr; }
+  .hero-content { grid-template-columns: 1fr; }
   .portrait { max-width: 8rem; }
 }
