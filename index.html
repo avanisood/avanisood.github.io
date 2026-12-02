@@ -2,86 +2,82 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Avani Sood</title>
-  <link rel="stylesheet" href="style.css"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Avani Sood, an IIIT Hyderabad student researching how supervised fine-tuning changes language models and their behavior." />
+  <title>Avani Sood | Language Model Interpretability</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Karla:wght@400;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-
-  <!-- ===== Header ===== -->
-  <header>
-    <h1>Avani Sood</h1>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#education">Education</a>
-      <a href="#skills">Skills</a>
-      <a href="#cv">CV</a>
+  <header class="site-bar">
+    <a class="site-name" href="#about">Avani Sood</a>
+    <nav aria-label="Main navigation">
+      <a href="#research">Research</a>
+      <a href="#teaching">Teaching</a>
+      <a href="assets/cv.pdf">CV</a>
+      <a href="mailto:avani.sood@research.iiit.ac.in">Email</a>
     </nav>
   </header>
 
-  <!-- ===== Hero Section with Profile Pic ===== -->
-  <section class="hero">
-    <div class="text">
-      <h2>Hi, I'm Avani 👋</h2>
-      <p>
-        I’m a Computer Science student passionate about building thoughtful, user-centered technology that solves real-world problems. I enjoy solving puzzles, coding efficient systems, and diving into exciting learning experiences across tech, writing, and innovation.
-      </p>
-    </div>
-    <div class="image">
-      <img src="assets/profile.jpg" alt="Avani Sood Profile Picture" />
-    </div>
-  </section>
+  <main class="desktop">
+    <section id="about" class="window-box hero" aria-labelledby="profile-name">
+      <div class="window-header" aria-hidden="true"><span>About.exe</span><span class="window-controls"></span></div>
+      <div class="window-body hero-content">
+        <span class="sparkle hero-star" aria-hidden="true">✦</span>
+        <div>
+          <h1 id="profile-name">Hi, I’m Avani.</h1>
+          <p class="affiliation">B.Tech. + M.S. by Research in Computer Science · IIIT Hyderabad</p>
+          <p>I study how supervised fine-tuning changes language models and whether changes in their internal representations can help predict changes in their behavior.</p>
+          <div class="profile-links">
+            <a class="window-button window-button-gold" href="assets/cv.pdf" download>Download CV (PDF)</a>
+            <a class="window-button" href="https://github.com/avanisood">GitHub</a>
+          </div>
+        </div>
+        <img class="portrait" src="assets/profile.jpg" alt="Avani Sood" />
+      </div>
+    </section>
 
-  <!-- ===== Local Photos Section ===== -->
-  <section class="photos">
-    <h2>My Hometown</h2>
-    <div class ="photo">
-      <img src="assets/bangalore1.jpeg" alt="Image of Bangalore" />
-    </div>
-    <div class ="photo">
-      <img src="assets/bangalore2.jpeg" alt="Another image of Bangalore" />
-    </div>
-  </section>
+    <section id="research" class="window-box research" aria-labelledby="research-heading">
+      <div class="window-header"><h2 id="research-heading">Selected Research &amp; Projects</h2><span class="window-controls" aria-hidden="true"></span></div>
+      <div class="window-body project-list">
+        <article>
+          <p class="project-type">Ongoing research</p>
+          <h3>Predicting the Effects of Supervised Fine-Tuning</h3>
+          <p>I fit predictors in language-model activation space to estimate what changes after fine-tuning. I’m testing whether those predictions also carry over to generated behavior.</p>
+          <a class="text-link" href="https://github.com/avanisood/effects-of-sft">Code for the fine-tuning project</a>
+        </article>
+        <article>
+          <p class="project-type">Course research project</p>
+          <h3>Fidelity-Calibrated Probing</h3>
+          <p>I co-developed and evaluated linear probes for graded misalignment. Continuous supervision did not beat a difference-of-means baseline in our evaluation. Probe scores shifted before we observed misalignment in generated answers.</p>
+        </article>
+        <article>
+          <p class="project-type">Accessibility prototype · 2nd place, Megathon 2026</p>
+          <h3>Morph</h3>
+          <p>I co-built a prototype that adapts web interfaces at runtime. We demonstrated voice-controlled layouts, hands-free pointer control, haptic feedback, and multilingual input.</p>
+        </article>
+      </div>
+    </section>
 
-  <!-- ===== Education Section ===== -->
-  <section id="education">
-    <h2>Education & Achievements</h2>
-    <ul>
-      <li><strong>IIIT Hyderabad</strong>, BTech + MS by Research, CSE (2024–2029)</li>
-      <li><strong>DPS Bangalore</strong>, Grades 11–12 (2022–2024)</li>
-      <li>UGEE Rank 25</li>
-      <li>1st Place Megathon 2024 (OSDG Track)</li>
-      <li>Fastest Female Cuber in India (2019–2023)</li>
-      <li>Multiple Female National Records in Speedcubing</li>
-    </ul>
-  </section>
+    <section id="teaching" class="window-box" aria-labelledby="teaching-heading">
+      <div class="window-header"><h2 id="teaching-heading">Teaching</h2><span class="window-controls" aria-hidden="true"></span></div>
+      <div class="window-body">
+        <h3>Mechanistic Interpretability of Language Models</h3>
+        <p>Teaching assistant · IIIT Hyderabad · Monsoon 2026</p>
+      </div>
+    </section>
 
-  <!-- ===== Skills Section ===== -->
-  <section id="skills">
-    <h2>Technical Skills</h2>
-    <ul>
-      <li><strong>Languages:</strong> Python, C, C++ (Completed DSA course)</li>
-      <li><strong>Web:</strong> HTML, CSS, React (Worked on a Netflix Clone)</li>
-      <li><strong>Tools:</strong> Git, Bash, Trello (Beginner)</li>
-      <li><strong>Databases:</strong> SQL, NoSQL (Beginner)</li>
-      <li><strong>Other:</strong> Content Writing, Speedcubing</li>
-    </ul>
-  </section>
-
-  <!-- ===== CV Section ===== -->
-  <section id="cv">
-    <h2>My CV</h2>
-    <a href="assets/cv.pdf" target="_blank" download>📄 Download My CV (PDF)</a>
-  </section>
-
-
-  <!--Contact -->
-  <section id="contact">
-    <h2>Send me a Message</h2>
-    <textarea id="userInput" placeholder="Type here..."></textarea>
-    <button onclick="readInput()">Submit</button>
-  </section>
-
-  <script src="script.js"></script>
+    <section class="window-box" aria-labelledby="outside-heading">
+      <div class="window-header"><h2 id="outside-heading">Outside Research</h2><span class="window-controls" aria-hidden="true"></span></div>
+      <div class="window-body">
+        <h3>Speedcubing</h3>
+        <p>I’ve competed in speedcubing across events including 3×3, 4×4, and Megaminx.</p>
+        <a class="text-link" href="https://www.worldcubeassociation.org/persons/2017SOOD02">World Cube Association results</a>
+      </div>
+    </section>
+  </main>
+  <div class="wave-decoration" aria-hidden="true"></div>
 </body>
 </html>
