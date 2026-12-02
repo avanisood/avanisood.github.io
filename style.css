@@ -19,7 +19,7 @@
   --cloud-core: light-dark(#ffffffe6, #667b9452);
   --cloud-edge: light-dark(#fff9, #4754672e);
   --wave: light-dark(#2b4c6f68, #46638c85);
-  --ui-font: 'Space Mono', monospace;
+  --ui-font: 'Karla', system-ui, sans-serif;
   --display-font: 'DM Serif Display', Georgia, serif;
 }
 
@@ -34,7 +34,7 @@ body {
   position: relative;
   isolation: isolate;
   color: var(--ink);
-  font: 1.0625rem/1.55 'Karla', system-ui, sans-serif;
+  font: 1.0625rem/1.55 var(--ui-font);
   background:
     radial-gradient(ellipse 105px 46px at 9% 13%, var(--cloud-core), var(--cloud-edge) 55%, transparent 100%),
     radial-gradient(ellipse 140px 55px at 91% 24%, var(--cloud-core), var(--cloud-edge) 55%, transparent 100%),
