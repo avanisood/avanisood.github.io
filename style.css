@@ -1,23 +1,24 @@
 :root {
   color-scheme: light dark;
-  --sky: light-dark(#b8d8d8, #092653);
-  --paper: light-dark(#fefefe, #08254c);
+  --sky: light-dark(#b8d8d8, #0f1b30);
+  --paper: light-dark(#fefefe, #0f1b30);
   --ink: light-dark(#2c2c2c, #f6f4ff);
-  --outline: light-dark(#3d3d3d, #527dbd);
+  --outline: light-dark(#3d3d3d, #647d9b);
   --gold: light-dark(#e8c17c, #ffcf7e);
   --focus: light-dark(#2d7a8c, #ffe3a7);
   --link: light-dark(#1a4d5c, #ffda8f);
   --trim: light-dark(#2c2c2c, #ffda8f);
-  --divider: light-dark(#c8dadd, #32588d);
-  --button-hover: light-dark(#eee, #153e74);
-  --nav-hover: light-dark(#fff9, #173e75);
-  --header-top: light-dark(#f5f5f5, #1a4783);
-  --header-bottom: light-dark(#e5e5e5, #103261);
-  --background-top: light-dark(#e7f2f6, #041e42);
-  --background-bottom: light-dark(#fdfefe, #041e42);
-  --cloud-core: light-dark(#ffffffe6, #275fae60);
-  --cloud-edge: light-dark(#fff9, #123d782e);
-  --wave: light-dark(#2b4c6f68, #2459a4a6);
+  --divider: light-dark(#c8dadd, #3b4f6a);
+  --button-hover: light-dark(#eee, #20334f);
+  --nav-hover: light-dark(#fff9, #213650);
+  --header-top: light-dark(#f5f5f5, #263d5a);
+  --header-bottom: light-dark(#e5e5e5, #18283f);
+  --background-top: light-dark(#e7f2f6, #282c32);
+  --background-bottom: light-dark(#fdfefe, #21252b);
+  --background-tail: light-dark(#b8d8d8, #282e37);
+  --cloud-core: light-dark(#ffffffe6, #667b9452);
+  --cloud-edge: light-dark(#fff9, #4754672e);
+  --wave: light-dark(#2b4c6f68, #46638c85);
   --ui-font: 'Space Mono', monospace;
   --display-font: 'DM Serif Display', Georgia, serif;
 }
@@ -39,7 +40,7 @@ body {
     radial-gradient(ellipse 140px 55px at 91% 24%, var(--cloud-core), var(--cloud-edge) 55%, transparent 100%),
     radial-gradient(ellipse 105px 46px at 13% 62%, var(--cloud-core), var(--cloud-edge) 55%, transparent 100%),
     radial-gradient(ellipse 115px 48px at 91% 79%, var(--cloud-core), var(--cloud-edge) 55%, transparent 100%),
-    linear-gradient(180deg, var(--background-top) 0%, var(--background-bottom) 78%, var(--sky) 100%);
+    linear-gradient(180deg, var(--background-top) 0%, var(--background-bottom) 78%, var(--background-tail) 100%);
 }
 
 .site-bar {
