@@ -1,23 +1,23 @@
 :root {
   color-scheme: light dark;
-  --sky: light-dark(#b8d8d8, #101d56);
-  --paper: light-dark(#fefefe, #0b1543);
+  --sky: light-dark(#b8d8d8, #092653);
+  --paper: light-dark(#fefefe, #08254c);
   --ink: light-dark(#2c2c2c, #f6f4ff);
-  --outline: light-dark(#3d3d3d, #536be0);
+  --outline: light-dark(#3d3d3d, #527dbd);
   --gold: light-dark(#e8c17c, #ffcf7e);
   --focus: light-dark(#2d7a8c, #ffe3a7);
   --link: light-dark(#1a4d5c, #ffda8f);
   --trim: light-dark(#2c2c2c, #ffda8f);
-  --divider: light-dark(#c8dadd, #384b9e);
-  --button-hover: light-dark(#eee, #1c2d75);
-  --nav-hover: light-dark(#fff9, #21347f);
-  --header-top: light-dark(#f5f5f5, #2846b3);
-  --header-bottom: light-dark(#e5e5e5, #1a2e87);
-  --background-top: light-dark(#e7f2f6, #04071d);
-  --background-bottom: light-dark(#fdfefe, #080f36);
-  --cloud-core: light-dark(#ffffffe6, #284ebd60);
-  --cloud-edge: light-dark(#fff9, #152a852e);
-  --wave: light-dark(#2b4c6f68, #2a49c9a6);
+  --divider: light-dark(#c8dadd, #32588d);
+  --button-hover: light-dark(#eee, #153e74);
+  --nav-hover: light-dark(#fff9, #173e75);
+  --header-top: light-dark(#f5f5f5, #1a4783);
+  --header-bottom: light-dark(#e5e5e5, #103261);
+  --background-top: light-dark(#e7f2f6, #041e42);
+  --background-bottom: light-dark(#fdfefe, #041e42);
+  --cloud-core: light-dark(#ffffffe6, #275fae60);
+  --cloud-edge: light-dark(#fff9, #123d782e);
+  --wave: light-dark(#2b4c6f68, #2459a4a6);
   --ui-font: 'Space Mono', monospace;
   --display-font: 'DM Serif Display', Georgia, serif;
 }
