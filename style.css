@@ -49,6 +49,7 @@ body {
 
 .site-bar .site-name { padding-left: 0; font-size: 1rem; }
 .site-bar a:hover { background: #fff9; text-decoration: underline; }
+.site-bar nav a[aria-current='page'] { text-decoration: underline; text-underline-offset: .2em; }
 
 .desktop {
   width: min(68rem, calc(100% - 2rem));
@@ -83,7 +84,7 @@ body {
   text-transform: uppercase;
 }
 
-.window-header h2 { margin: 0; font: inherit; }
+.window-header h1 { margin: 0; font: inherit; }
 .hero .window-header { text-transform: none; }
 .window-controls { flex: none; letter-spacing: .25em; }
 .window-controls::after { content: '○○'; }
@@ -118,13 +119,13 @@ body {
 .hero-star { position: absolute; top: .65rem; right: 1rem; pointer-events: none; }
 .profile-links { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.15rem; }
 
-.window-body h3 {
+.project-list h2 {
   margin: 0 0 .35rem;
   font: 400 clamp(1.3rem, 3vw, 1.65rem)/1.2 var(--display-font);
 }
 
 .window-body p + .text-link { display: inline-block; margin-top: .4rem; }
-.window-body h3 + p { margin: 0; }
+.project-list h2 + p { margin: 0; }
 .project-list { padding-top: 0; padding-bottom: 0; }
 .project-list article { padding: 1.2rem 0; }
 .project-list article + article { border-top: 1px solid #c8dadd; }
