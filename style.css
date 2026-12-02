@@ -107,7 +107,7 @@ body {
   text-transform: uppercase;
 }
 
-.window-header h1 { margin: 0; font: inherit; }
+.window-header :is(h1, h2) { margin: 0; font: inherit; }
 .hero .window-header { text-transform: none; }
 .window-controls { color: var(--trim); flex: none; letter-spacing: .25em; }
 .window-controls::after { content: '○○'; }
@@ -178,7 +178,7 @@ body {
 }
 .profile-links { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.15rem; }
 
-.project-list h2, .thoughts h2 {
+.project-list h2 {
   margin: 0 0 .35rem;
   font: 400 clamp(1.3rem, 3vw, 1.65rem)/1.2 var(--display-font);
 }
@@ -191,11 +191,8 @@ body {
 .project-type { margin: 0 0 .3rem; color: var(--link); font: 700 .78rem/1.5 var(--ui-font); }
 .text-link { color: var(--link); text-underline-offset: .15em; }
 .teaching-notes p { margin: 0; max-width: 66ch; }
-.thoughts {
-  border-top: 1px solid var(--divider);
-  margin-top: 1.25rem;
-  padding-top: 1.25rem;
-}
+.thoughts { width: min(100%, 32rem); }
+.thoughts p { margin: 0; }
 
 .window-button {
   display: inline-block;
