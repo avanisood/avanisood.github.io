@@ -137,7 +137,7 @@ body {
   border-radius: 8px;
 }
 
-.about-desktop { position: relative; }
+.sparkle-desktop { position: relative; }
 .sparkle { color: var(--gold); line-height: 1; }
 .sparkle-cluster {
   position: absolute;
@@ -155,6 +155,27 @@ body {
 .scattered-sparkle { pointer-events: none; }
 .sparkle-top { top: 1.05rem; left: 8%; font-size: 1rem; transform: rotate(-15deg); }
 .sparkle-bottom { bottom: 4.25rem; right: 17%; font-size: 1.3rem; transform: rotate(12deg); }
+.page-sparkles-top {
+  top: .4rem;
+  right: 10%;
+  transform: scale(.76) rotate(8deg);
+  transform-origin: top right;
+}
+.page-sparkles-bottom {
+  inset: auto auto 3rem 18%;
+  transform: scale(.67) rotate(-16deg);
+}
+.beyond-desktop .page-sparkles-top {
+  left: 21%;
+  right: auto;
+  transform-origin: top left;
+}
+.beyond-desktop .page-sparkles-bottom {
+  bottom: 2.25rem;
+  left: auto;
+  right: 13%;
+  transform: scale(.8) rotate(14deg);
+}
 .profile-links { display: flex; flex-wrap: wrap; gap: .55rem; margin-top: 1.15rem; }
 
 .project-list h2, .thoughts h2 {
@@ -208,6 +229,7 @@ body {
   .desktop { padding-top: 1.5rem; gap: 1rem; }
   .hero-content { grid-template-columns: 1fr; }
   .portrait { max-width: 8rem; }
-  .sparkle-cluster { right: .45rem; transform: scale(.8); transform-origin: top right; }
+  .hero-content .sparkle-cluster { right: .45rem; transform: scale(.8); transform-origin: top right; }
   .sparkle-top { top: .35rem; font-size: .82rem; }
+  .page-sparkles-top { top: .15rem; transform: scale(.43); }
 }
