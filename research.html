@@ -8,7 +8,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&amp;family=Karla:wght@400;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=pages-1" />
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="style.css?v=royal-blue" />
 </head>
 <body>
   <header class="site-bar">
@@ -19,6 +20,7 @@
       <a href="beyond-research.html">Beyond Research</a>
       <a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a>
       <a href="mailto:avani.sood@research.iiit.ac.in">Email</a>
+      <button class="theme-toggle" type="button" aria-pressed="false" hidden>Dark mode</button>
     </nav>
   </header>
 
@@ -29,7 +31,7 @@
         <article>
           <p class="project-type">Ongoing research</p>
           <h2>Predicting the Effects of Supervised Fine-Tuning</h2>
-          <p>Given a language model and the examples we plan to fine-tune it on, can we predict how its answers will change? I compare the original and fine-tuned models’ activations while both process the same answer. In one experiment, a model trained on incorrect suggestions appeared to get better at spotting errors. When we tested it with correct suggestions, it rejected those too. I’m now looking at how to predict what the model will do in cases where those two explanations lead to different answers.</p>
+          <p>Can we predict how supervised fine-tuning will change a language model’s behavior from the starting model and the examples we plan to train it on?</p>
         </article>
         <article>
           <p class="project-type">Accessibility prototype · 2nd place, Megathon 2026</p>
